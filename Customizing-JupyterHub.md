@@ -11,4 +11,11 @@ to use their own project logo.
 c.JupyterHub.logo_file = '../cylc.png'
 ```
 
+## Spawn form
+
+JupyterHub provides a form that can be used to override the configured spawner settings.
+
+## Display notes to users
+
+To display notes to users, such as security warnings for example, 
 
