@@ -15,6 +15,13 @@ c.JupyterHub.logo_file = '../cylc.png'
 
 JupyterHub provides a form that can be used to override the configured spawner settings.
 
+Example of use cases:
+
+- The network ports available are limited due to firewall; so instead of using random ports, the spawner could allow users to type or choose from a range of ports
+- There are multiple environments such as research, production, tests, and the user can choose which environment to use
+
+JupyterHub has a [code example](https://github.com/jupyterhub/jupyterhub/blob/master/examples/spawn-form/jupyterhub_config.py) showing how to use this feature.
+
 ## Display notes to users
 
 To display notes to users, such as security warnings for example, 
