@@ -26,5 +26,10 @@ JupyterHub has a [code example](https://github.com/jupyterhub/jupyterhub/blob/ma
 
 ## Display notes to users
 
-To display notes to users, such as security warnings for example, 
+To display notes to users, such as security warnings for example, you could either extend a page of JupyterHub template, or just
+set the `JupyterHub.template_vars` configuration value.
+
+```
+JupyterHub.template_vars = {'announcement': 'This is PRODUCTION!'}
+```
 
