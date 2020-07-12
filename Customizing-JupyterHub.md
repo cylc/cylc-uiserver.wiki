@@ -2,6 +2,8 @@
 
 Customizing JupyterHub is a common task, with recurrent threads in the JupyterHub gitter channel, and in their Discourse list. Unfortunately, for some customizations, users may have to edit JupyterHub source code.
 
+The main reference for customizing JupyterHub is its documentation page, in special the part about [working with templates](https://jupyterhub.readthedocs.io/en/stable/reference/templates.html).
+
 ## Logo
 
 The `c.JupyterHub.logo_file` configuration key in `jupyterhub_config.py` customizes the logo. Allowing users
